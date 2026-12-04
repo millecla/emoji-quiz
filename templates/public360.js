@@ -1,0 +1,30 @@
+/* Emne: Public 360° – moduler og funktioner (navne fra Public 360°-hjælpecentret, dansk og engelsk)
+   Se felt-forklaring i templates/jul.js */
+QUIZ_TEMPLATES.push({id:'p360',icon:'🗂️',name:{da:'Public 360°',en:'Public 360°'},skin:'kontor',questions:[
+{d:1,int:true,c:'Funktion',cEn:'Function',e:'🔍🌍',a:'Global søgning',alt:'Global search',h:'Søg på tværs af sager, dokumenter og kontakter',hEn:'Search across cases, documents and contacts'},
+{d:1,int:true,c:'Funktion',cEn:'Function',e:'📂✨',a:'Opret ny sag',alt:'Create a new case',h:'Det første, man gør med en ny henvendelse',hEn:'The first step for a new matter'},
+{d:1,int:true,c:'Outlook',cEn:'Outlook',e:'📧🖱️➡️📂',a:'Træk og slip e-mails til en sag',alt:'Drag and drop emails to a case',h:'Fra Outlook direkte ind på sagen',hEn:'From Outlook straight into the case'},
+{d:1,int:true,c:'Funktion',cEn:'Function',e:'🔁📄✅',a:'Workflow',alt:'',h:'Send dokumenter til review eller godkendelse',hEn:'Send documents for review or approval'},
+{d:1,int:true,c:'Funktion',cEn:'Function',e:'🔖⭐',a:'Bogmærker',alt:'Bookmarks',h:'Genveje til de sager, du bruger tit',hEn:'Shortcuts to the cases you use often'},
+{d:1,int:true,c:'Funktion',cEn:'Function',e:'#️⃣🏷️',a:'Hashtags',alt:'',h:'Mærk elementer med et lille tegn foran ordet',hEn:'Tag items with a small sign in front of the word'},
+{d:1,int:true,c:'Modul',cEn:'Module',e:'👥📇',a:'Kontaktregistret',alt:'Contact register',h:'Her findes personer og virksomheder',hEn:'Where people and companies live'},
+{d:2,int:true,c:'Modul',cEn:'Module',e:'✍️📄🔐',a:'360° Sign',alt:'Digital signering / Digital signing',h:'Send dokumenter til digital underskrift',hEn:'Send documents for digital signature'},
+{d:2,int:true,c:'Modul',cEn:'Module',e:'🙋👀📜',a:'Aktindsigt',alt:'Access request',h:'En borger vil se dokumenterne',hEn:'A citizen wants to see the documents'},
+{d:2,int:true,c:'Modul',cEn:'Module',e:'🏛️👥🗳️',a:'Møde og udvalg',alt:'Meetings and boards / 360° eMeetings',h:'Dagsordener, udvalg og politikere',hEn:'Agendas, committees and politicians'},
+{d:2,int:true,c:'Funktion',cEn:'Function',e:'📤📨📬',a:'Ekspedere dokumenter',alt:'Dispatch documents',h:'Send det færdige dokument ud til modtagerne',hEn:'Send the finished document to the recipients'},
+{d:2,int:true,c:'Funktion',cEn:'Function',e:'⏰⌛🔔',a:'Frister',alt:'Deadlines',h:'Hvornår skal det være færdigt?',hEn:'When must it be done?'},
+{d:2,int:true,c:'Modul',cEn:'Module',e:'🧾✍️🤝',a:'Kontraktadministration',alt:'Contract management',h:'Kontraktsager og kontraktdokumenter',hEn:'Contract folders and contract documents'},
+{d:2,int:true,c:'Funktion',cEn:'Function',e:'🤫🔒📄',a:'Undtag for offentlighed',alt:'Apply secrecy',h:'Ikke alt må ses af alle',hEn:'Not everything may be seen by everyone'},
+{d:2,int:true,c:'Funktion',cEn:'Function',e:'📥❓📄',a:'Uregistrerede dokumenter',alt:'Unregistered documents',h:'Dokumenter, der venter på at blive registreret',hEn:'Documents waiting to be registered'},
+{d:2,int:true,c:'Integration',cEn:'Integration',e:'💬👥📁',a:'Integration med MS Teams',alt:'MS Teams integration',h:'Arkivér filer fra et kendt samarbejdsværktøj',hEn:'Archive files from a well-known collaboration tool'},
+{d:3,int:true,c:'Arkivfunktion',cEn:'Archive function',e:'🗑️📦⏳',a:'Kassation',alt:'Disposal',h:'Når arkivalier må destrueres',hEn:'When records may be destroyed'},
+{d:3,int:true,c:'Rapport',cEn:'Report',e:'📰📋🌍',a:'Offentlig journal',alt:'Public journal',h:'Listen over dokumenter, offentligheden kan se',hEn:'The list of documents the public can see'},
+{d:3,int:true,c:'Modul',cEn:'Module',e:'🏚️🕰️🔍',a:'eArchive 360° Historisk søgning',alt:'eArchive 360° Historic search',h:'Søg i data fra et gammelt system',hEn:'Search data from an old system'},
+{d:3,int:true,c:'Integration',cEn:'Integration',e:'🔌🧩📡',a:'SIF',alt:'Simple Integration Framework',h:'Standardiserede webservices til integrationer med 360°',hEn:'Standardised web services for integrations with 360°'},
+{d:3,int:true,c:'Modul',cEn:'Module',e:'📜📏🔄',a:'Styrende dokumenter',alt:'Policy documents',h:'Retningslinjer med livscyklus og revision',hEn:'Guidelines with a life cycle and revisions'},
+{d:3,int:true,c:'Funktion',cEn:'Function',e:'📄1️⃣📄2️⃣🔀',a:'Filversioner og varianter',alt:'File versions and variants',h:'Samme fil – flere udgaver',hEn:'Same file – several editions'},
+{d:3,int:true,c:'Rapport',cEn:'Report',e:'⏳📋🔴',a:'Restanceliste',alt:'Backlog list',h:'Hvad er ikke blevet behandlet i tide?',hEn:'What hasn’t been handled in time?'},
+{d:3,int:true,c:'Funktion',cEn:'Function',e:'🛡️🔐🗂️',a:'Sikret zone',alt:'Secure zone',h:'Et ekstra beskyttet område',hEn:'An extra protected area'},
+{d:3,int:true,c:'Modul',cEn:'Module',e:'🗣️📄📨',a:'Høringsdokumenter',alt:'Consultation documents',h:'Send ud og få svar fra mange parter',hEn:'Send out and get replies from many parties'},
+{d:3,int:true,c:'Funktion',cEn:'Function',e:'✅📄🖊️',a:'Afskrive dokumenter',alt:'Sign off documents',h:'Markér at et indgående dokument er færdigbehandlet',hEn:'Mark an incoming document as handled'}
+]});
