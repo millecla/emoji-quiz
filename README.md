@@ -1,55 +1,57 @@
-# Emoji-quiz
+# Emoji quiz
 
-En quiz til Teams-møder: Værten deler sin skærm, deltagerne rækker hånden op i Teams, og den første må gætte, hvad emojierne betyder. Værten registrerer rigtige og forkerte svar.
+A quiz for Teams meetings: the host shares their screen, players raise their hand in Teams, and the first one gets to guess what the emojis mean. The host records correct and wrong answers.
 
-## Sådan starter du
+**Play online:** https://millecla.github.io/emoji-quiz/
 
-1. Dobbeltklik på **`Start quiz.bat`** (åbner quizzen i Microsoft Edge) – eller åbn **`index.html`** direkte i Edge eller Chrome.
-2. Vælg emne, skriv deltagernes navne, og klik **Start quizzen**.
-3. I Teams: Del **kun browservinduet** med quizzen, ikke hele skærmen.
+## Getting started
 
-Der skal ingen server eller installation til. Det hele kører i din browser. Internet bruges kun til skrifttyperne (uden internet bruges systemets skrifttyper).
+1. Open **https://millecla.github.io/emoji-quiz/** - or run it locally: double-click **`Start quiz.bat`** (opens the quiz in Microsoft Edge), or open **`index.html`** directly in Edge or Chrome.
+2. Choose a topic, enter the players' names and click **Start quizzen** (Start the quiz).
+3. In Teams: share **only the browser window** with the quiz, not your whole screen.
 
-**Svarark til dig:** Åbn `index.html` i et ekstra browservindue og sæt `#svarark` bag på adressen, fx
-`file:///C:/_dev/_env/emoji-quiz/index.html#svarark`. Vinduet følger automatisk med quizzen og viser svarene. Begge vinduer skal være i samme browser.
+No server or installation is needed. Everything runs in your browser. The internet is only used for the fonts (without internet, the system fonts are used).
 
-## Indstillinger
+**Answer sheet for the host:** Open the quiz in a second browser window and add `#svarark` to the end of the address, e.g.
+`https://millecla.github.io/emoji-quiz/#svarark` (or `file:///C:/path/to/emoji-quiz/index.html#svarark` locally). The window follows the quiz automatically and shows the answers. Both windows must be in the same browser and opened from the same address (online or local).
 
-- **Emne:** Jul, Public 360°, Film, Tv-serier, Musik, Computerspil, Arkitektur, Historie og Øl – plus dine egne.
-- **Deltagere:**
-  - *Dansk og engelsk – alle kan være med* (standard): Kun spørgsmål, som alle kan svare på. Svar vises med både dansk og engelsk titel, og hint og kategori står på begge sprog. Skærmens sprog kan skiftes mellem dansk og engelsk.
-  - *Kun dansk:* Alle spørgsmål – også de rent danske – og kun danske titler og tekster.
-- **Udseende:** Automatisk (passer til emnet) eller et af temaerne Jul, Quizaften, Biograf, Koncert, Arkade, Museum, Pub og Kontor.
-- **Antal spørgsmål** pr. sværhedsgrad (let 1 point, mellem 2 point, svær 3 point), minuspoint og "brug helst nye spørgsmål".
+## Settings
 
-Tastaturgenveje under spillet: `1–9` vælg deltager · `R` rigtigt · `F` forkert · `H` hint · `V` vis svar · `→` næste · `Ctrl+Z` fortryd.
+- **Topic:** Christmas, Public 360°, Movies, TV series, Music, Video games, Architecture, History and Beer - plus your own.
+- **Players:**
+  - *Danish and English - everyone can play* (default): Only questions everyone can answer. Answers are shown with both the Danish and English title, and hints and categories are shown in both languages. The screen language can be switched between Danish and English.
+  - *Danish only:* All questions - including the purely Danish ones - with Danish titles and texts only.
+- **Look:** Automatic (matches the topic) or one of the themes Christmas, Quiz night, Cinema, Concert, Arcade, Museum, Pub and Office.
+- **Number of questions** per difficulty (easy 1 point, medium 2 points, hard 3 points), minus points for wrong answers, and "prefer new questions".
 
-## Tilføj og ret spørgsmål
+Keyboard shortcuts during the game: `1-9` pick player · `R` correct · `F` wrong · `H` hint · `V` show answer · `→` next · `Ctrl+Z` undo.
 
-**I quizzen (hurtigst):** Klik **Rediger spørgsmål og emner**. Her kan du rette, tilføje og slette spørgsmål i det valgte emne og oprette helt nye emner (**+ Nyt emne**). Ændringerne gemmes i browseren.
+## Adding and editing questions
 
-**Fast i filerne (holder også i andre browsere):**
-- Hvert emne er en fil i `templates/`. Åbn fx `templates/film.js` i en teksteditor og tilføj en linje som de andre:
+**In the quiz (fastest):** Click **Rediger spørgsmål og emner** (Edit questions and topics). Here you can edit, add and delete questions in the selected topic and create entirely new topics (**+ Nyt emne**). Changes are saved in the browser.
+
+**Permanently in the files (also works in other browsers):**
+- Each topic is a file in `templates/`. Open e.g. `templates/film.js` in a text editor and add a line like the others:
   ```js
   {d:2,int:true,c:'Film',cEn:'Movie',e:'🦇🦸',a:'Batman',alt:'',h:'Gotham City',hEn:'Gotham City'},
   ```
-  `d` = sværhed (1–3) · `int` = alle kan svare (`false` = kun med ved "Kun dansk") · `c`/`cEn` = kategori · `e` = emojis · `a` = svar · `alt` = også godkendt (fx engelsk titel) · `h`/`hEn` = hint på dansk/engelsk.
-- Et emne, du har lavet i quizzen, gøres fast sådan: **Rediger → Backup og eksport → Eksportér som skabelonfil**, kopiér teksten ind i `templates/egne.js` og genindlæs siden.
-- Et helt nyt emne som egen fil: Kopiér en af filerne i `templates/`, giv den et nyt `id`, og tilføj en `<script src="templates/minfil.js"></script>`-linje i `index.html`.
+  `d` = difficulty (1-3) · `int` = everyone can answer (`false` = only included with "Danish only") · `c`/`cEn` = category · `e` = emojis · `a` = answer · `alt` = also accepted (e.g. English title) · `h`/`hEn` = hint in Danish/English.
+- To make a topic you created in the quiz permanent: **Rediger → Backup og eksport → Eksportér som skabelonfil** (Edit → Backup and export → Export as template file), paste the text into `templates/egne.js` and reload the page.
+- A completely new topic as its own file: copy one of the files in `templates/`, give it a new `id`, and add a `<script src="templates/myfile.js"></script>` line in `index.html`.
 
-Bemærk: Har du rettet i et indbygget emne i quizzen, bruger browseren din rettede udgave frem for filen. Klik **Gendan standardspørgsmål** for at se filens spørgsmål igen.
+Note: If you have edited a built-in topic in the quiz, the browser uses your edited version instead of the file. Click **Gendan standardspørgsmål** (Restore default questions) to see the file's questions again.
 
-## Temaer
+## Themes
 
-Farver, baggrundseffekt (sne, konfetti, stjerner, bobler …) og pynt for hvert tema står i `themes.js`. Kopiér et tema og ret farverne for at lave dit eget.
+Colours, background effect (snow, confetti, stars, bubbles ...) and decorations for each theme are defined in `themes.js`. Copy a theme and change the colours to make your own.
 
-## Filer
+## Files
 
-| Fil | Indhold |
+| File | Contents |
 |---|---|
-| `index.html` | Siden, der åbnes. Her står listen over emnefiler. |
-| `app.js` | Spillets logik |
-| `style.css` | Layout og styling |
-| `themes.js` | Visuelle temaer |
-| `templates/*.js` | Emner med spørgsmål |
-| `Start quiz.bat` | Åbner quizzen i Edge |
+| `index.html` | The page you open. Lists the topic files. |
+| `app.js` | Game logic |
+| `style.css` | Layout and styling |
+| `themes.js` | Visual themes |
+| `templates/*.js` | Topics with questions |
+| `Start quiz.bat` | Opens the quiz in Edge |
